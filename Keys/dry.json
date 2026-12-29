@@ -1,0 +1,44 @@
+{
+  "world": "a757a62ca516e4033fbc2dce1c17e04a09e180520c15a8b861725122a9cafd3d",
+  "dry": [
+    {
+      "seed": 17,
+      "steps": 672,
+      "regularIdenticalPracticeBeats": 32,
+      "examples": [
+        "restWithDelayedSound",
+        "restWithPeer"
+      ]
+    },
+    {
+      "seed": 18,
+      "steps": 672,
+      "regularIdenticalPracticeBeats": 32,
+      "examples": [
+        "restWithDelayedSound",
+        "restWithPeer"
+      ]
+    }
+  ],
+  "channelPairs": 9,
+  "veil": {
+    "sameObservation": 384,
+    "differentString": 256,
+    "differentScore": 104,
+    "example": {
+      "beat": 34,
+      "target": 4,
+      "action": 0,
+      "actual": [
+        4,
+        0
+      ],
+      "correct": [
+        true,
+        false
+      ],
+      "frameHash": "7827fee93359ab4c050d2a28678b491fc101330f4307f28cd2b675c5d6dd13dd",
+      "pcmHash": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+    }
+  }
+}

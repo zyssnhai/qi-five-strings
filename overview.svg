@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" role="img" aria-labelledby="ttl desc">
+ <title id="ttl">栖 · 五弦之间 · 晚到的一拍</title><desc id="desc">双人五弦合奏 · 示意时间线。时间从左向右，间隔 0.10 秒。</desc>
+ <defs>
+ <linearGradient id="sky" x1="0" y1="1" x2="0.92" y2="0"><stop stop-color="#fcdfd5"/><stop offset=".58" stop-color="#fcf8ed"/><stop offset="1" stop-color="#e3f0f3"/></linearGradient>
+ <linearGradient id="sea" x2="0.1" y2="1"><stop stop-color="#92c9cd"/><stop offset="1" stop-color="#539ba6"/></linearGradient>
+ </defs>
+ <rect width="1120" height="330" fill="url(#sky)"/>
+ <circle cx="321" cy="200" r="40" fill="#fffcf2"/>
+ <path fill="#accaC7" d="M0 228L65 213 98 217 150 201 190 198 220 205 256 226 315 236H0Z"/>
+ <path fill="url(#sea)" d="M0 230 Q135 221 250 234 T490 238 L490 330H0Z"/>
+ <path fill="#ebf5ef" d="M0 261Q70 243 157 259T346 266L490 290V330H0Z"/>
+ <path fill="#87bbc1" d="M0 267 Q92 252 170 266 T378 272L508 313V330H0Z"/>
+ <path fill="#588e9c" d="M0 300Q80 283 160 298T365 306L472 321V330H0Z"/>
+ <path fill="#fffdf3" d="M268 238h84l-38 4zm28 10h44l-13 3zm-53 8h97l-24 3z"/>
+ <path d="M396 0C452 118 355 195 416 330H1120V0Z" fill="#f9fbf9"/>
+ <g fill="#1b394c" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+ <text x="48" y="63" fill="#326b9c" font-size="16" letter-spacing="4">QI   /   02</text>
+ <text x="45" y="128" font-weight="600" font-size="41">晚到的一拍</text>
+ <text x="49" y="168" font-size="22">栖 · 五弦之间</text>
+ <text x="457" y="58" font-size="23" font-weight="600">双人五弦合奏 · 示意时间线</text>
+ <text x="457" y="302" fill="#415d68" font-size="18">时间从左向右，间隔 0.10 秒</text>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(279 48) rotate(35) scale(1)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(327 85) rotate(70) scale(0.77)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(360 57) rotate(-5) scale(0.66)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(307 149) rotate(15) scale(0.48)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(225 26) rotate(50) scale(0.53)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path fill="#f29caa" stroke="#e391a8" transform="translate(351 211) rotate(80) scale(0.44)" d="M0 0Q-16 -10 -7 -23L-2 -19 1 -25Q12 -14 0 0"/>
+<path d="M628 118v139" stroke="#a8bfc1" stroke-dasharray="4 5"/><text x="628" y="101" text-anchor="middle" font-size="19">0.80 s</text>
+<path d="M799 118v139" stroke="#a8bfc1" stroke-dasharray="4 5"/><text x="799" y="101" text-anchor="middle" font-size="19">0.90 s</text>
+<path d="M970 118v139" stroke="#a8bfc1" stroke-dasharray="4 5"/><text x="970" y="101" text-anchor="middle" font-size="19">1.00 s</text>
+<text x="457" y="157" font-size="20">落指</text>
+<text x="457" y="238" font-size="20">听见</text>
+<path d="M654 166 C708 215 730 172 773 213" fill="none" stroke="#326b9c" stroke-width="3"/>
+<path d="M825 166 C879 215 901 172 944 213" fill="none" stroke="#b5506b" stroke-width="3"/>
+<rect x="572" y="130" rx="18" width="112" height="40" fill="#326b9c"/><text x="628" y="157" fill="white" text-anchor="middle" font-size="18">第一弦</text>
+<rect x="743" y="130" rx="18" width="112" height="40" fill="#b5506b"/><text x="799" y="157" fill="white" text-anchor="middle" font-size="18">第二弦</text>
+<rect x="914" y="130" rx="18" width="112" height="40" fill="#547892"/><text x="970" y="157" fill="white" text-anchor="middle" font-size="18">第三弦</text>
+<rect x="572" y="211" rx="18" width="112" height="40" fill="#697a83"/><text x="628" y="238" fill="white" text-anchor="middle" font-size="18">底噪</text>
+<rect x="723" y="211" rx="18" width="152" height="40" fill="#326b9c"/><text x="799" y="238" fill="white" text-anchor="middle" font-size="18">第一弦 ＋ 伴奏</text>
+<rect x="894" y="211" rx="18" width="152" height="40" fill="#b5506b"/><text x="970" y="238" fill="white" text-anchor="middle" font-size="18">第二弦 ＋ 第三弦</text>
+</g></svg>
